@@ -1,5 +1,5 @@
 {
-  "_v": 1,
+  "_v": 1797643808974,
   "hero": {
     "badge": "DECORA A TU MANERA",
     "l1": "CUADROS",
@@ -105,6 +105,11 @@
           "w": 20,
           "h": 20,
           "price": 18000
+        },
+        {
+          "w": 30,
+          "h": 30,
+          "price": 30000
         }
       ]
     },
@@ -145,19 +150,9 @@
       "desc": "Cuadro enmarcado con vidrio protector, listo para exhibir. Incluye llavero de regalo.",
       "measures": [
         {
-          "w": 20,
-          "h": 30,
-          "price": 48000
-        },
-        {
           "w": 30,
           "h": 40,
-          "price": 68000
-        },
-        {
-          "w": 40,
-          "h": 60,
-          "price": 110000
+          "price": 70000
         }
       ]
     }
