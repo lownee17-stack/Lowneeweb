@@ -1,0 +1,194 @@
+{
+  "_v": 1,
+  "hero": {
+    "badge": "DECORA A TU MANERA",
+    "l1": "CUADROS",
+    "l2": "DECORATIVOS",
+    "l3": "QUE HABLAN DE TI",
+    "lead": "Convierte tus artistas, momentos e ideas favoritas en cuadros decorativos que le dan personalidad a tus espacios.",
+    "cta1": "EXPLORAR CATÁLOGO",
+    "cta2": "PERSONALIZAR MI CUADRO",
+    "p1": "Diseños personalizados",
+    "p2": "Materiales y acabados cuidados",
+    "p3": "Atención directa"
+  },
+  "products": [
+    {
+      "id": "p0",
+      "tier": "medio",
+      "title": "Duki · 5202",
+      "price": 36000,
+      "size": "30 x 40",
+      "extra": "Con gancho",
+      "desc": "Póster con la lista de canciones del álbum 5202.",
+      "img": "@p0",
+      "imgs": [
+        "@p0"
+      ]
+    },
+    {
+      "id": "p1",
+      "tier": "basico",
+      "title": "Slipknot · Before I Forget",
+      "price": 18000,
+      "size": "20 x 20",
+      "extra": "Sin gancho",
+      "desc": "Cuadro con estilo de reproductor de música, inspirado en «Before I Forget».",
+      "img": "@p1",
+      "imgs": [
+        "@p1"
+      ]
+    },
+    {
+      "id": "p2",
+      "tier": "basico",
+      "title": "Tus álbumes favoritos",
+      "price": 18000,
+      "size": "20 x 20",
+      "extra": "Sin gancho",
+      "desc": "Tu álbum favorito también puede sonar en tu pared.",
+      "img": "@p2",
+      "fit": "contain",
+      "imgs": [
+        "@p2"
+      ]
+    },
+    {
+      "id": "p3",
+      "tier": "medio",
+      "title": "Loki",
+      "price": 72000,
+      "size": "40 x 60",
+      "extra": "Con gancho",
+      "desc": "Cuadro Marvel de Loki.",
+      "img": "@p3",
+      "imgs": [
+        "@p3"
+      ]
+    },
+    {
+      "id": "p4",
+      "tier": "medio",
+      "title": "Capitán América",
+      "price": 72000,
+      "size": "40 x 60",
+      "extra": "Con gancho",
+      "desc": "Cuadro Marvel del Capitán América.",
+      "img": "@p4",
+      "imgs": [
+        "@p4"
+      ]
+    },
+    {
+      "id": "p5",
+      "tier": "medio",
+      "title": "Iron Man",
+      "price": 72000,
+      "size": "40 x 60",
+      "extra": "Con gancho",
+      "desc": "Cuadro Marvel de Iron Man.",
+      "img": "@p5",
+      "imgs": [
+        "@p5"
+      ]
+    }
+  ],
+  "plans": {
+    "basico": {
+      "title": "Poliestireno",
+      "sub": "El plan más económico",
+      "badge": "Ligero y práctico",
+      "hook": "Sin gancho para colgar. Pensados para repisa o base.",
+      "desc": "Cuadros ligeros y prácticos, con vinilo adhesivo y un acabado visual atractivo para decorar tus espacios.",
+      "measures": [
+        {
+          "w": 20,
+          "h": 20,
+          "price": 18000
+        }
+      ]
+    },
+    "medio": {
+      "title": "MDF + Vinilo",
+      "sub": "Equilibrio entre buen precio y calidad",
+      "badge": "Con gancho trasero",
+      "hook": "Con gancho trasero para colgar en la pared.",
+      "desc": "Personaliza tu cuadro con el diseño que quieras. Ideal para decorar, regalar o tener tus recuerdos siempre cerca.",
+      "measures": [
+        {
+          "w": 20,
+          "h": 30,
+          "price": 22000
+        },
+        {
+          "w": 30,
+          "h": 40,
+          "price": 36000
+        },
+        {
+          "w": 40,
+          "h": 60,
+          "price": 72000
+        },
+        {
+          "w": 50,
+          "h": 70,
+          "price": 105000
+        }
+      ]
+    },
+    "pro": {
+      "title": "Enmarcado",
+      "sub": "La mejor presentación",
+      "badge": "Llavero incluido",
+      "hook": "Incluye marco, vidrio protector y llavero.",
+      "desc": "Cuadro enmarcado con vidrio protector, listo para exhibir. Incluye llavero de regalo.",
+      "measures": [
+        {
+          "w": 20,
+          "h": 30,
+          "price": 48000
+        },
+        {
+          "w": 30,
+          "h": 40,
+          "price": 68000
+        },
+        {
+          "w": 40,
+          "h": 60,
+          "price": 110000
+        }
+      ]
+    }
+  },
+  "keys": {
+    "show": "1",
+    "script": "personalízalo",
+    "title": "LLAVEROS",
+    "titleY": "PERSONALIZADOS",
+    "lead": "Lleva tu diseño favorito contigo: llaveros con la foto, el artista o la frase que tú elijas. Perfectos para regalar.",
+    "note": "Incluido sin costo en el plan PRO (Enmarcado).",
+    "cta": "PEDIR MI LLAVERO",
+    "perks": [
+      "Diseño 100% personalizado",
+      "Argolla metálica incluida",
+      "Ideal para regalar"
+    ],
+    "opts": [
+      {
+        "label": "1 llavero",
+        "price": 8000
+      },
+      {
+        "label": "3 llaveros",
+        "price": 21000
+      },
+      {
+        "label": "6 llaveros",
+        "price": 39000
+      }
+    ],
+    "imgs": []
+  }
+}
